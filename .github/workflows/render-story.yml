@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render-story:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,4 +44,15 @@ jobs:
             exit 0
           fi
           git commit -m "Render cinematic Story for ${{ steps.request.outputs.path }}"
-          git push
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo 'Story output push failed after three attempts.' >&2
+              exit 1
+            fi
+            sleep $((attempt * 5))
+          done
