@@ -1,0 +1,20 @@
+{
+  "status": "READY",
+  "render_id": "RENDER-f22f0250-f788-422c-8133-a92c1d9e3147",
+  "schema": "isy-reel-request-v3",
+  "audio": true,
+  "music_source": "BUILT_IN_AMBIENT_V1",
+  "design_family": "QUIET_CENTER",
+  "design_position": "RIGHT",
+  "layout": "NATIVE_STORY_DESIGN_V4",
+  "logo_asset_used": "LIGHT",
+  "logo_rendered": true,
+  "frame_durations": [
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "rendered_at": "2026-12-05T19:28:11Z"
+}
