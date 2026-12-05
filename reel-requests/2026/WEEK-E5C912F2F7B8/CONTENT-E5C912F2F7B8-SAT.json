@@ -1,6 +1,6 @@
 {
   "schema": "isy-reel-request-v3",
-  "render_id": "RENDER-9ee64148-4044-474b-90b5-1a8739c663bd",
+  "render_id": "RENDER-cb25e523-2bb4-49d8-8c7a-4db2263fee9b",
   "week_id": "WEEK-E5C912F2F7B8",
   "content_id": "CONTENT-E5C912F2F7B8-SAT",
   "seconds_per_slide": 3,
@@ -12,13 +12,13 @@
     5
   ],
   "cinematic": {
-    "media_id": "ISY-CIN-WATERFALL-003",
-    "category": "WATER",
-    "subtype": "WATERFALL",
+    "media_id": "ISY-CIN-RAIN-002",
+    "category": "RAIN",
+    "subtype": "RAIN",
     "mood": "RENEWAL",
-    "public_url": "https://raw.githubusercontent.com/iseeyourememberyoumatter/i-see-you-blog-media/main/cinematic/phase-1/ISY-CIN-WATERFALL-003.mp4",
+    "public_url": "https://raw.githubusercontent.com/iseeyourememberyoumatter/i-see-you-blog-media/main/cinematic/phase-1/ISY-CIN-RAIN-002.mp4",
     "duration_seconds": 8,
-    "loop_mode": "NATURAL_REPEAT"
+    "loop_mode": "SEAMLESS"
   },
   "overlay": {
     "layout": "NATIVE_STORY_DESIGN_V4",
